@@ -6,6 +6,7 @@
     
     <title>Нові автобуси у Києві: на які маршрути вийшла сучасна партія транспорту | Новини столиці</title>
     <meta name="description" content="На маршрути Києва вийшли ще 20 нових інклюзивних автобусів, закуплених у Туреччині за підтримки ЄІБ. Дізнайтеся перелік маршрутів та характеристики нового транспорту: кондиціонери, відеоспостереження, пандуси.">
+    <meta name="keywords" content="Київ, нові автобуси, громадський транспорт, Віталій Кличко, автобусні маршрути Київ, інклюзивний транспорт, ЄІБ, новини Києва">
     
     <style>
         /* Базові стилі сторінки */
@@ -87,17 +88,10 @@
             color: var(--primary-color);
         }
 
-        /* Стилі для фото та цитат (новий блок) */
+        /* Стилі для фото та цитат */
         .article-media {
             margin: 30px 0;
             padding: 0;
-        }
-
-        .article-media img {
-            width: 100%;
-            height: auto;
-            border-radius: 6px;
-            display: block;
         }
 
         .media-caption blockquote {
@@ -109,6 +103,46 @@
             font-size: 14px;
             font-style: italic;
             border-radius: 0 4px 4px 0;
+        }
+
+        /* СТИЛІ ДЛЯ ЕФЕКТУ ПРИ НАВЕДЕННІ НА ФОТО (НОВЕ) */
+        .img-hover-wrapper {
+            position: relative;
+            display: block;
+            width: 100%;
+            border-radius: 6px;
+            overflow: hidden; /* Щоб затемнення не виходило за краї кутів */
+        }
+
+        .img-hover-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        /* Затемнена смуга з текстом, яка з'являється при наведенні */
+        .img-hover-wrapper::after {
+            content: attr(data-alt);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            color: #ffffff;
+            padding: 12px 20px;
+            box-sizing: border-box;
+            font-size: 14px;
+            font-weight: 500;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease-in-out;
+            pointer-events: none; /* Щоб підказка не заважала клікати на фото */
+        }
+
+        .img-hover-wrapper:hover::after {
+            opacity: 1;
+            transform: translateY(0);
         }
 
         /* Теги */
@@ -171,7 +205,11 @@
             </p>
 
             <figure class="article-media">
-                <img src="URL_ФОТО_1.jpg" alt="Мер Києва Віталій Кличко оглядає нові інклюзивні автобуси, закуплені у Туреччині">
+                <div class="img-hover-wrapper" data-alt="Мер Києва Віталій Кличко оглядає нові інклюзивні автобуси, закуплені у Туреччині">
+                    <img src="URL_ФОТО_1.jpg" 
+                         alt="Мер Києва Віталій Кличко оглядає нові інклюзивні автобуси, закуплені у Туреччині" 
+                         title="Мер Києва Віталій Кличко оглядає нові інклюзивні автобуси, закуплені у Туреччині">
+                </div>
                 <figcaption class="media-caption">
                     <blockquote>Фото: kyivcity.gov.ua — Віталій Кличко під час презентації нової партії міського транспорту.</blockquote>
                 </figcaption>
@@ -197,7 +235,11 @@
             </ul>
 
             <figure class="article-media">
-                <img src="URL_ФОТО_2.jpg" alt="Ряд нових 12-метрових жовтих автобусів, вишикуваних у автопарку перед виходом на маршрут">
+                <div class="img-hover-wrapper" data-alt="Ряд нових 12-метрових жовтих автобусів, вишикуваних у автопарку перед виходом на маршрут">
+                    <img src="URL_ФОТО_2.jpg" 
+                         alt="Ряд нових 12-метрових жовтих автобусів, вишикуваних у автопарку перед виходом на маршрут"
+                         title="Ряд нових 12-метрових жовтих автобусів, вишикуваних у автопарку перед виходом на маршрут">
+                </div>
                 <figcaption class="media-caption">
                     <blockquote>Фото: kyivcity.gov.ua — Нові транспортні засоби повністю відповідають сучасним вимогам інклюзивності.</blockquote>
                 </figcaption>
@@ -238,6 +280,12 @@
                 <span class="html-tag">&lt;meta</span> 
                 <span class="html-attr">name=</span><span class="html-val">"description"</span> 
                 <span class="html-attr">content=</span><span class="html-val">"На маршрути Києва вийшли ще 20 нових інклюзивних автобусів, закуплених у Туреччині за підтримки ЄІБ. Дізнайтеся перелік маршрутів та характеристики нового транспорту: кондиціонери, відеоспостереження, пандуси."</span><span class="html-tag">&gt;</span>
+            </div>
+            <br>
+            <div>
+                <span class="html-tag">&lt;meta</span> 
+                <span class="html-attr">name=</span><span class="html-val">"keywords"</span> 
+                <span class="html-attr">content=</span><span class="html-val">"Київ, нові автобуси, громадський транспорт, Віталій Кличко, автобусні маршрути Київ, інклюзивний транспорт, ЄІБ, новини Києва"</span><span class="html-tag">&gt;</span>
             </div>
         </div>
 
